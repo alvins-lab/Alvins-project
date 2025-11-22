@@ -1,0 +1,151 @@
+body{
+    font-family: Arial, sans-serif;
+}
+header{
+    display: flex;
+    align-items: center;
+    font-size: 26px;
+    margin: bottom 20px;
+}
+#logo{
+    width: 100px;
+    height: 100px;
+    margin-left: 10px;
+}
+.logo_a{
+    display: flex;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+.logo_span{
+    color: green;
+    margin-right: 100px;
+    margin-left: 20px;
+}
+.header_ul{
+    display: flex;
+    gap: 121px;
+    list-style: none;
+    margin: 10px;
+    padding: 30px;
+}
+.header_item{
+    text-decoration: none;
+    font-weight: bold;
+    color: green;
+}
+.hero{
+    display: flex;
+    margin-bottom: 30px;
+}
+.hero_welcome{
+    color: green;
+    font-size: 23px;
+}
+.inside_h{
+    color: green;
+}
+.hero_button{
+    padding: 10px 10px;
+    background-color: green;
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    color: white;
+}
+.hero_button:hover {
+    color: transparent; 
+}
+.hero_button::after {
+    content: ""; 
+    position: absolute;
+    inset: 0;           
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: gold;
+    font-weight: bold;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.hero_button:hover::after {
+    content: "0710152025";
+    opacity: 1;       
+}
+.hero_portfolio{
+    color: rgb(29, 36, 25);
+    cursor: pointer;
+    background-color: rgb(129, 152, 129);
+    border-radius: 10px;
+}
+.inside_hero{
+    display: flex;
+    flex-direction: column;
+}
+.hero_buttons{
+    display: flex;
+    gap: 1cm;
+}
+.reputation{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+.reputation_one{
+    color: green;
+}
+.reputation_two{
+    color: green;
+}
+.reputation_three{
+    color: green;
+}
+.skills{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+.skills_heading{
+    color: green;
+}
+.skills_one{
+    color: green;
+}
+.skill_button{
+    padding: 10px 20px;
+    background-color: green;
+    border-radius: 10px;
+}
+.skills_visual{
+    color: black;
+}
+.skills_ux{
+    color: black;
+}
+.skills_design{
+    color: black;
+}
+.portfolio{
+    display: flex;
+    margin-bottom: 30px;
+}
+.portfolio_heading{
+    color: green;
+    font-size: 30px;
+}
+.inside_portfolio{
+    color: green;
+}
+.creative_works{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.footer_img{
+   width: 300px;
+   height: 300px;
+   border-radius: 50%;
+}
